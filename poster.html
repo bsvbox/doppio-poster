@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px; height: 1500px;
+    font-family: 'Outfit', 'DejaVu Sans', sans-serif;
+    background: #F7F3EC;
+    background-image: radial-gradient(circle at 85% 8%, #FBE9DD 0, transparent 42%),
+                      radial-gradient(circle at 8% 92%, #F3E2D3 0, transparent 40%);
+    color: #3B2C56;
+    overflow: hidden;
+    position: relative;
+  }
+  .wrap { padding: 72px 76px 0 76px; }
+  /* Official Doppio logo, verbatim from the bounty brief (light background: colours as given) */
+  .logo { width: 420px; height: auto; display: block; }
+  h1 {
+    margin-top: 40px;
+    font-size: 94px; line-height: 1.04; font-weight: 800; letter-spacing: -1.5px;
+  }
+  h1 .coral { color: #F0664A; }
+  .sub {
+    margin-top: 20px; font-size: 40px; font-weight: 600; color: #F0664A;
+    letter-spacing: 0.2px;
+  }
+  .card {
+    margin-top: 36px; background: #FFFFFF; border-radius: 28px;
+    padding: 34px 38px 30px 38px;
+    box-shadow: 0 18px 44px rgba(59,44,86,0.13);
+  }
+  .card .badge {
+    display: inline-block; background: #FDEDE6; color: #C24A2E;
+    font-size: 24px; font-weight: 700; padding: 8px 18px; border-radius: 999px;
+    margin-bottom: 22px;
+  }
+  .line { font-size: 31px; line-height: 1.45; font-weight: 600; margin-bottom: 14px; }
+  .line b { color: #F0664A; }
+  .line .who { color: #8A7FA3; font-weight: 700; }
+  .card .done {
+    margin-top: 18px; padding-top: 20px; border-top: 2px solid #F0E9DC;
+    font-size: 28px; font-weight: 700; color: #3B2C56;
+  }
+  .card .done span { color: #2E7D4F; }
+  .feats { margin-top: 34px; }
+  .feat { display: flex; align-items: center; font-size: 33px; font-weight: 600; margin-bottom: 16px; }
+  .feat .tick {
+    width: 44px; height: 44px; border-radius: 50%; background: #F0664A; color: #FFF;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px; font-weight: 800; margin-right: 20px; flex: none;
+  }
+  .cta {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    background: #3B2C56; color: #F3EEE9; padding: 40px 76px 38px 76px;
+  }
+  .cta .big { font-size: 52px; font-weight: 800; letter-spacing: -0.5px; }
+  .cta .big em { font-style: normal; color: #F4A47E; }
+  .cta .small { margin-top: 10px; font-size: 29px; font-weight: 600; color: #C9BFD9; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#3B2C56"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#3B2C56">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+    <h1>Your meeting ends.<br><span class="coral">Your notes are done.</span></h1>
+    <div class="sub">AI note taker in 60+ languages</div>
+    <div class="card">
+      <div class="badge">Bangla + English, mid-sentence</div>
+      <div class="line"><span class="who">Ayesha:</span> Let&rsquo;s lock the launch date today.</div>
+      <div class="line"><span class="who">Rafi:</span> Agreed &mdash; I&rsquo;ll send the summary right after.</div>
+      <div class="done"><span>&#10003;</span> Summary ready &middot; 3 action items &middot; Speaker labels</div>
+    </div>
+    <div class="feats">
+      <div class="feat"><span class="tick">&#10003;</span> No bot joins your call</div>
+      <div class="feat"><span class="tick">&#10003;</span> Audio never stored</div>
+      <div class="feat"><span class="tick">&#10003;</span> Ask Doppio &mdash; timestamped answers</div>
+    </div>
+  </div>
+  <div class="cta">
+    <div class="big">Try free: <em>heydoppio.com</em></div>
+    <div class="small">Free: 2 hours a month, no card.</div>
+  </div>
+</body>
+</html>
